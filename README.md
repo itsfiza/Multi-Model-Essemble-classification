@@ -1,10 +1,8 @@
 # Machine Learning Pipeline on Noisy Data: UCI Bank Marketing Dataset
 
 **Name:** Fiza Zahid
-**Roll No:** 24F-AI-028
 **Course:** Machine Learning
-**Assignment:** 01
-**Submitted to:** Sir Hamza Farooqi
+
 
 ---
 
@@ -22,7 +20,7 @@ The data is noisy: missing values are hidden as the text `"unknown"`, some featu
 | `ML_Assignment01_Report_Fiza_Zahid.pdf` | Short 2-page report (preprocessing decisions, model comparison, conclusions) |
 | `README.md` | This file |
 
-> The dataset (`bank-full.csv`) is not included. Download it from the UCI link above and place it in the same folder as the notebook.
+
 
 ## Pipeline Summary
 
